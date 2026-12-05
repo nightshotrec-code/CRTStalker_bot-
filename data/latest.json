@@ -77,20 +77,6 @@
     "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20-para-retro-gamin-1253139675"
   },
   {
-    "title": "2 Monitores SONY PVM 20L4 CRT de Segunda mano por 2.100 EUR en Barcelona | Wallapop",
-    "platform": "Wallapop",
-    "price": "2100 €",
-    "location": "Barcelona",
-    "link": "https://es.wallapop.com/item/2-monitores-sony-pvm-20l4-crt-1163214143"
-  },
-  {
-    "title": "Monitor Sony PVM-2730QM 27\" de Segunda mano por 800 EUR en Madrid | Wallapop",
-    "platform": "Wallapop",
-    "price": "800 €",
-    "location": "Madrid",
-    "link": "https://es.wallapop.com/item/monitor-sony-pvm-2730qm-27-1195114186"
-  },
-  {
     "title": "Monitor JVC TM-1010 PN Pal/NTSC de Segunda mano por 90 EUR en Madrid | Wallapop",
     "platform": "Wallapop",
     "price": "90 €",
@@ -98,11 +84,25 @@
     "link": "https://es.wallapop.com/item/monitor-jvc-tm-1010-pn-pal-ntsc-1253142288"
   },
   {
+    "title": "2 Monitores SONY PVM 20L4 CRT de Segunda mano por 2.100 EUR en Barcelona | Wallapop",
+    "platform": "Wallapop",
+    "price": "2100 €",
+    "location": "Barcelona",
+    "link": "https://es.wallapop.com/item/2-monitores-sony-pvm-20l4-crt-1163214143"
+  },
+  {
     "title": "Cable scart bnc rgb con extractor sincros de Segunda mano por 24 EUR en Madrid | Wallapop",
     "platform": "Wallapop",
     "price": "24 €",
     "location": "Madrid",
     "link": "https://es.wallapop.com/item/cable-rgb-para-consolas-retro-pvm-y-bvm-1074157590"
+  },
+  {
+    "title": "Monitor Sony PVM-2730QM 27\" de Segunda mano por 800 EUR en Madrid | Wallapop",
+    "platform": "Wallapop",
+    "price": "800 €",
+    "location": "Madrid",
+    "link": "https://es.wallapop.com/item/monitor-sony-pvm-2730qm-27-1195114186"
   },
   {
     "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
@@ -308,18 +308,18 @@
     "link": "https://es.wallapop.com/item/camara-de-video-antigua-562175521"
   },
   {
-    "title": "Cámara de video VHS-C Philips Explorer VKR6853 de Segunda mano por 40 EUR en Cremona | Wallapop",
-    "platform": "Wallapop",
-    "price": "40 €",
-    "location": "Cremona",
-    "link": "https://es.wallapop.com/item/videocamera-vhs-c-philips-explorer-vkr6853-camera-1258758047"
-  },
-  {
     "title": "Cámara de vídeo sony ccd-f330e handycam de Segunda mano por 30 EUR en Valencia | Wallapop",
     "platform": "Wallapop",
     "price": "30 €",
     "location": "Valencia",
     "link": "https://es.wallapop.com/item/camara-de-video-sony-ccd-f330e-handycam-1021894633"
+  },
+  {
+    "title": "Cámara de video VHS-C Philips Explorer VKR6853 de Segunda mano por 40 EUR en Cremona | Wallapop",
+    "platform": "Wallapop",
+    "price": "40 €",
+    "location": "Cremona",
+    "link": "https://es.wallapop.com/item/videocamera-vhs-c-philips-explorer-vkr6853-camera-1258758047"
   },
   {
     "title": "Cámara video años 80 de Segunda mano por 30 EUR en Fuengirola | Wallapop",
@@ -385,18 +385,18 @@
     "link": "https://www.vinted.es/items/2719124674-video-vhs"
   },
   {
-    "title": "VHS Disney | Vinted",
-    "platform": "Vinted",
-    "price": "3 €",
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/2812241326-vhs-disney"
-  },
-  {
     "title": "Cintas de video VHS. Gran oferta (originales) - Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1623219054-cintas-de-video-vhs-gran-oferta-originales"
+  },
+  {
+    "title": "VHS Disney | Vinted",
+    "platform": "Vinted",
+    "price": "3 €",
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/2812241326-vhs-disney"
   },
   {
     "title": "VHS Harry Potter | Vinted",
