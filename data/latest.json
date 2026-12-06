@@ -63,13 +63,6 @@
     "link": "https://es.wallapop.com/item/2-monitores-sony-pvm-20l4-crt-1163214143"
   },
   {
-    "title": "Monitor Sony Trinitron PVM-20 para retro gamin de Segunda mano por 250 EUR en Madrid | Wallapop",
-    "platform": "Wallapop",
-    "price": "250 €",
-    "location": "Madrid",
-    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20-para-retro-gamin-1253139675"
-  },
-  {
     "title": "monitor de video analogico profesional de Segunda mano por 100 EUR en Santiponce | Wallapop",
     "platform": "Wallapop",
     "price": "100 €",
@@ -77,18 +70,25 @@
     "link": "https://es.wallapop.com/item/monitor-de-video-874591466"
   },
   {
-    "title": "MONITOR SONY PVM-20M2E CRT TV PROFESIONAL de Segunda mano por 800 EUR en Madrid | Wallapop",
-    "platform": "Wallapop",
-    "price": "800 €",
-    "location": "Madrid",
-    "link": "https://es.wallapop.com/item/monitor-profesional-sony-pvm-20m2e-crt-tv-1079994016"
-  },
-  {
     "title": "Monitor JVC TM-1010 PN Pal/NTSC de Segunda mano por 90 EUR en Madrid | Wallapop",
     "platform": "Wallapop",
     "price": "90 €",
     "location": "Madrid",
     "link": "https://es.wallapop.com/item/monitor-jvc-tm-1010-pn-pal-ntsc-1253142288"
+  },
+  {
+    "title": "Monitor Sony Trinitron PVM-20 para retro gamin de Segunda mano por 250 EUR en Madrid | Wallapop",
+    "platform": "Wallapop",
+    "price": "250 €",
+    "location": "Madrid",
+    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20-para-retro-gamin-1253139675"
+  },
+  {
+    "title": "MONITOR SONY PVM-20M2E CRT TV PROFESIONAL de Segunda mano por 800 EUR en Madrid | Wallapop",
+    "platform": "Wallapop",
+    "price": "800 €",
+    "location": "Madrid",
+    "link": "https://es.wallapop.com/item/monitor-profesional-sony-pvm-20m2e-crt-tv-1079994016"
   },
   {
     "title": "Monitor Sony PVM-2730QM 27\" de Segunda mano por 800 EUR en Madrid | Wallapop",
@@ -294,11 +294,11 @@
     "link": "https://es.wallapop.com/item/camara-de-video-antigua-562175521"
   },
   {
-    "title": "Cámara de vídeo sony ccd-f330e handycam de Segunda mano por 30 EUR en Valencia | Wallapop",
+    "title": "Cintas Sony HI8 de Segunda mano por 1 EUR en Barcelona | Wallapop",
     "platform": "Wallapop",
-    "price": "30 €",
-    "location": "Valencia",
-    "link": "https://es.wallapop.com/item/camara-de-video-sony-ccd-f330e-handycam-1021894633"
+    "price": "1 €",
+    "location": "Barcelona",
+    "link": "https://es.wallapop.com/item/cintas-hi8-video8-nuevas-991469984"
   },
   {
     "title": "Cámara Video Panasonic S VHS PAL de Segunda mano por 75 EUR en Barrio Peral | Wallapop",
@@ -308,11 +308,11 @@
     "link": "https://es.wallapop.com/item/camara-video-panasonic-s-vhs-pal-764483096"
   },
   {
-    "title": "Cintas Sony HI8 de Segunda mano por 1 EUR en Barcelona | Wallapop",
+    "title": "Cámara de vídeo sony ccd-f330e handycam de Segunda mano por 30 EUR en Valencia | Wallapop",
     "platform": "Wallapop",
-    "price": "1 €",
-    "location": "Barcelona",
-    "link": "https://es.wallapop.com/item/cintas-hi8-video8-nuevas-991469984"
+    "price": "30 €",
+    "location": "Valencia",
+    "link": "https://es.wallapop.com/item/camara-de-video-sony-ccd-f330e-handycam-1021894633"
   },
   {
     "title": "Cámara de video VHS-C Philips Explorer VKR6853 de Segunda mano por 40 EUR en Cremona | Wallapop",
@@ -350,13 +350,6 @@
     "link": "https://es.wallapop.com/item/baterias-para-sony-hi8-video8-1001470830"
   },
   {
-    "title": "Pasar vhs a dvd en Alicante/Alacant en WALLAPOP",
-    "platform": "Wallapop",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://es.wallapop.com/item/pasar-cintas-a-dvd-85395040"
-  },
-  {
     "title": "Sony Video8 AF Cámara de video de Segunda mano por 100 EUR en Sevilla | Wallapop",
     "platform": "Wallapop",
     "price": "100 €",
@@ -369,6 +362,13 @@
     "price": "65 €",
     "location": "Granollers",
     "link": "https://es.wallapop.com/item/camara-vidio-sony-hi8-654802579"
+  },
+  {
+    "title": "Digitalización Cintas Mini Dv DVcam Hi8 video 8 de Segunda mano por 10 EUR en Barcelona | Wallapop",
+    "platform": "Wallapop",
+    "price": "10 €",
+    "location": "Barcelona",
+    "link": "https://es.wallapop.com/item/digitalizacion-betacam-sp-sx-y-digital-dvcam-hi8-562161805"
   },
   {
     "title": "Camera Kohka super 8 | Vinted",
@@ -413,17 +413,17 @@
     "link": "https://www.vinted.es/items/3122683540-lot-de-5-cassette-philips-vhs-e195"
   },
   {
-    "title": "Cintas video VHS Asterix y Ovelix | Vinted",
-    "platform": "Vinted",
-    "price": "1 €",
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1778367429-cintas-video-vhs-asterix-y-ovelix"
-  },
-  {
     "title": "Colección de películas Diario el Mundo en VHS. | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/337545321-colecci-n-de-pel-culas-diario-el-mundo-en-vhs"
+  },
+  {
+    "title": "Cintas video VHS Asterix y Ovelix | Vinted",
+    "platform": "Vinted",
+    "price": "1 €",
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1778367429-cintas-video-vhs-asterix-y-ovelix"
   }
 ]
