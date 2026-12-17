@@ -98,13 +98,6 @@
     "link": "https://es.wallapop.com/item/monitor-commodore-1084s-1157839706"
   },
   {
-    "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
-    "platform": "Wallapop",
-    "price": "420 €",
-    "location": "Málaga",
-    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
-  },
-  {
     "title": "Monitor SONY Trinitron PVM-2010 de Segunda mano por 295 EUR en Tarragona | Wallapop",
     "platform": "Wallapop",
     "price": "295 €",
@@ -117,6 +110,13 @@
     "price": "5500 €",
     "location": "Santiago de Compostela",
     "link": "https://es.wallapop.com/item/monitor-grado-1-sony-trimaster-el-165-1050933856"
+  },
+  {
+    "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
+    "platform": "Wallapop",
+    "price": "420 €",
+    "location": "Málaga",
+    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
   },
   {
     "title": "Sony PVM 6041 QM de Segunda mano por 270 EUR en Salamanca | Wallapop",
@@ -399,18 +399,18 @@
     "link": "https://www.vinted.es/items/1127271332-cassettes-disney-vhs-black-diamond-the-classics"
   },
   {
-    "title": "La Vanguardia VHS Barcelona des de l'Aire | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/4220134036-la-vanguardia-vhs-barcelona-des-de-laire"
-  },
-  {
     "title": "VHS Harry Potter | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1177567159-vhs-harry-potter"
+  },
+  {
+    "title": "La Vanguardia VHS Barcelona des de l'Aire | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/4220134036-la-vanguardia-vhs-barcelona-des-de-laire"
   },
   {
     "title": "Película La Bella Durmiente VHS | Vinted",
@@ -427,18 +427,18 @@
     "link": "https://www.vinted.es/items/1754544187-cinta-de-video-vhs-las-nuevas-aventuras-de-la-sirenita"
   },
   {
-    "title": "Vhs Dragon Ball Gt | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
-  },
-  {
     "title": "La Cenicienta VHS | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1666651385-la-cenicienta-vhs"
+  },
+  {
+    "title": "Vhs Dragon Ball Gt | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
   },
   {
     "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
@@ -455,10 +455,10 @@
     "link": "https://www.vinted.es/items/5881404937-el-silencio-de-los-corderos-1991-vhs-thriller-crimen-suspenso"
   },
   {
-    "title": "VHS Jungle Jack | Vinted",
+    "title": "VHS Evasión o Victoria | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/296583098-vhs-jungle-jack"
+    "link": "https://www.vinted.es/items/1986014568-vhs-evasion-o-victoria"
   }
 ]
