@@ -399,18 +399,18 @@
     "link": "https://www.vinted.es/items/1177567159-vhs-harry-potter"
   },
   {
-    "title": "Cassettes disney VHS. Black Diamond. The Classics | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1127271332-cassettes-disney-vhs-black-diamond-the-classics"
-  },
-  {
     "title": "Película La Bella Durmiente VHS | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
+  },
+  {
+    "title": "Cassettes disney VHS. Black Diamond. The Classics | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1127271332-cassettes-disney-vhs-black-diamond-the-classics"
   },
   {
     "title": "La Cenicienta VHS | Vinted",
@@ -448,13 +448,6 @@
     "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
   },
   {
-    "title": "VHS Jungle Jack | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/296583098-vhs-jungle-jack"
-  },
-  {
     "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -467,5 +460,12 @@
     "price": "1 €",
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1778367429-cintas-video-vhs-asterix-y-ovelix"
+  },
+  {
+    "title": "VHS Jungle Jack | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/296583098-vhs-jungle-jack"
   }
 ]
