@@ -63,18 +63,18 @@
     "link": "https://es.wallapop.com/item/monitor-jvc-tm-1010-pn-pal-ntsc-1253142288"
   },
   {
-    "title": "Monitor Sony Trinitron PVM-20 para retro gamin de Segunda mano por 250 EUR en Madrid | Wallapop",
-    "platform": "Wallapop",
-    "price": "250 €",
-    "location": "Madrid",
-    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20-para-retro-gamin-1253139675"
-  },
-  {
     "title": "Monitor Sony Trinitron PVM-9040M de Segunda mano por 185 EUR en Hernansancho | Wallapop",
     "platform": "Wallapop",
     "price": "185 €",
     "location": "Hernansancho",
     "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-9040m-1159073565"
+  },
+  {
+    "title": "Monitor Sony Trinitron PVM-20 para retro gamin de Segunda mano por 250 EUR en Madrid | Wallapop",
+    "platform": "Wallapop",
+    "price": "250 €",
+    "location": "Madrid",
+    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20-para-retro-gamin-1253139675"
   },
   {
     "title": "MONITOR SONY PVM-20M2E CRT TV PROFESIONAL de Segunda mano por 800 EUR en Madrid | Wallapop",
@@ -98,6 +98,13 @@
     "link": "https://es.wallapop.com/item/monitor-commodore-1084s-1157839706"
   },
   {
+    "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
+    "platform": "Wallapop",
+    "price": "420 €",
+    "location": "Málaga",
+    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
+  },
+  {
     "title": "Monitor Sony Trimaster EL 16’5” OLED de Segunda mano por 5.500 EUR en Santiago de Compostela | Wallapop",
     "platform": "Wallapop",
     "price": "5500 €",
@@ -117,13 +124,6 @@
     "price": "270 €",
     "location": "Salamanca",
     "link": "https://es.wallapop.com/item/sony-pvm-6041-qm-1035080548"
-  },
-  {
-    "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
-    "platform": "Wallapop",
-    "price": "420 €",
-    "location": "Málaga",
-    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
   },
   {
     "title": "Cable scart bnc rgb con extractor sincros de Segunda mano por 24 EUR en Madrid | Wallapop",
@@ -406,13 +406,6 @@
     "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
   },
   {
-    "title": "Cassettes disney VHS. Black Diamond. The Classics | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1127271332-cassettes-disney-vhs-black-diamond-the-classics"
-  },
-  {
     "title": "La Cenicienta VHS | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -434,13 +427,6 @@
     "link": "https://www.vinted.es/items/1754544187-cinta-de-video-vhs-las-nuevas-aventuras-de-la-sirenita"
   },
   {
-    "title": "El silencio de los corderos (1991) - VHS, Thriller, Crimen, Suspenso | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/5881404937-el-silencio-de-los-corderos-1991-vhs-thriller-crimen-suspenso"
-  },
-  {
     "title": "Vhs Dragon Ball Gt | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -455,17 +441,17 @@
     "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
   },
   {
-    "title": "Cintas video VHS Asterix y Ovelix | Vinted",
-    "platform": "Vinted",
-    "price": "1 €",
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1778367429-cintas-video-vhs-asterix-y-ovelix"
-  },
-  {
     "title": "VHS Jungle Jack | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/296583098-vhs-jungle-jack"
+  },
+  {
+    "title": "Cintas video VHS Asterix y Ovelix | Vinted",
+    "platform": "Vinted",
+    "price": "1 €",
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1778367429-cintas-video-vhs-asterix-y-ovelix"
   }
 ]
