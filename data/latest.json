@@ -252,6 +252,13 @@
     "link": "https://es.wallapop.com/item/television-sony-trinitron-971114589"
   },
   {
+    "title": "Camara Video 8 CCD-V200 Pro Sony de Segunda mano por 1.500 EUR en Collbató | Wallapop",
+    "platform": "Wallapop",
+    "price": "1500 €",
+    "location": "Collbató",
+    "link": "https://es.wallapop.com/item/camara-video-8-ccd-v200-pro-sony-89060211"
+  },
+  {
     "title": "Videocámara Sony Digital8 TRV238E de Segunda mano por 230 EUR en Puerto Real | Wallapop",
     "platform": "Wallapop",
     "price": "230 €",
@@ -357,13 +364,6 @@
     "link": "https://es.wallapop.com/item/camara-sony-handycam-video8-ccd-f340e-974035794"
   },
   {
-    "title": "Cámara de vídeo en mini dvd de Segunda mano por 140 EUR en Alpera | Wallapop",
-    "platform": "Wallapop",
-    "price": "140 €",
-    "location": "Alpera",
-    "link": "https://es.wallapop.com/item/camara-de-video-en-mini-dvd-104857035"
-  },
-  {
     "title": "Camera Kohka super 8 | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -406,18 +406,18 @@
     "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
   },
   {
-    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
-  },
-  {
     "title": "VHS Harry Potter | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1177567159-vhs-harry-potter"
+  },
+  {
+    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
   },
   {
     "title": "La Vanguardia VHS Barcelona des de l'Aire | Vinted",
@@ -441,13 +441,6 @@
     "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
   },
   {
-    "title": "Cinta de vídeo VHS Les tres bessones. La volta al món en 80 dies. | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1624661720-cinta-de-video-vhs-les-tres-bessones-la-volta-al-mon-en-80-dies"
-  },
-  {
     "title": "El silencio de los corderos (1991) - VHS, Thriller, Crimen, Suspenso | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -455,10 +448,17 @@
     "link": "https://www.vinted.es/items/5881404937-el-silencio-de-los-corderos-1991-vhs-thriller-crimen-suspenso"
   },
   {
-    "title": "VHS Evasión o Victoria | Vinted",
+    "title": "Cinta de vídeo VHS Les tres bessones. La volta al món en 80 dies. | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1986014568-vhs-evasion-o-victoria"
+    "link": "https://www.vinted.es/items/1624661720-cinta-de-video-vhs-les-tres-bessones-la-volta-al-mon-en-80-dies"
+  },
+  {
+    "title": "Tom e Jerry VHS | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/5989223150-tom-e-jerry-vhs"
   }
 ]
