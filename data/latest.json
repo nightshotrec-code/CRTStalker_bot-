@@ -133,13 +133,6 @@
     "link": "https://es.wallapop.com/item/cable-rgb-para-consolas-retro-pvm-y-bvm-1074157590"
   },
   {
-    "title": "Televisor CRT SONY TRINITRON DE 14 Pulgadas de Segunda mano por 185 EUR en Benavente | Wallapop",
-    "platform": "Wallapop",
-    "price": "185 €",
-    "location": "Benavente",
-    "link": "https://es.wallapop.com/item/tv-crt-sony-trinitron-14-1065599348"
-  },
-  {
     "title": "Televisor CRT SONY Trinitron WEGA ( 29 PULGADAS ) de Segunda mano por 75 EUR en Vilanova i la Geltrú | Wallapop",
     "platform": "Wallapop",
     "price": "75 €",
@@ -196,13 +189,6 @@
     "link": "https://es.wallapop.com/item/sony-trinitron-kv-c2983e-1038731543"
   },
   {
-    "title": "TELEVISOR CRT 20\" DE TUBO MOD-G1 de Segunda mano por 80 EUR en Elda | Wallapop",
-    "platform": "Wallapop",
-    "price": "80 €",
-    "location": "Elda",
-    "link": "https://es.wallapop.com/item/tv-crt-20-de-tubo---mod-g1-1275138778"
-  },
-  {
     "title": "Televisión retro sony Trinitron KV-29X1ETV de Segunda mano por 50 EUR en Salamanca | Wallapop",
     "platform": "Wallapop",
     "price": "50 €",
@@ -238,6 +224,13 @@
     "link": "https://es.wallapop.com/item/tv-sony-trinitron-132971809"
   },
   {
+    "title": "TV SONY TRINITRON KV-29FX30E de Segunda mano por 200 EUR en Sant Feliu de Llobregat | Wallapop",
+    "platform": "Wallapop",
+    "price": "200 €",
+    "location": "Sant Feliu de Llobregat",
+    "link": "https://es.wallapop.com/item/tv-sony-trinitron-kv-29fx30e-1150845284"
+  },
+  {
     "title": "Sony trinitron (MODELO COLECCIÓN MUY RARO) de Segunda mano por 345 EUR en Madrid | Wallapop",
     "platform": "Wallapop",
     "price": "345 €",
@@ -245,11 +238,18 @@
     "link": "https://es.wallapop.com/item/crt-sony-trinitron-fx-19-pulgadas-597494270"
   },
   {
-    "title": "TV SONY TRINITRON KV-29FX30E de Segunda mano por 200 EUR en Sant Feliu de Llobregat | Wallapop",
+    "title": "Tv Sony Trinitron KV29FC60E de segunda mano por 75 EUR en Girona en WALLAPOP",
     "platform": "Wallapop",
-    "price": "200 €",
-    "location": "Sant Feliu de Llobregat",
-    "link": "https://es.wallapop.com/item/tv-sony-trinitron-kv-29fx30e-1150845284"
+    "price": "75 €",
+    "location": "Girona",
+    "link": "https://es.wallapop.com/item/tv-sony-trinitron-kv29fc60e-894105245"
+  },
+  {
+    "title": "Televisión Sony Trinitron de Segunda mano por 120 EUR en Villablino | Wallapop",
+    "platform": "Wallapop",
+    "price": "120 €",
+    "location": "Villablino",
+    "link": "https://es.wallapop.com/item/television-sony-trinitron-971114589"
   },
   {
     "title": "Videocámara Sony Digital8 TRV238E de Segunda mano por 230 EUR en Puerto Real | Wallapop",
@@ -406,6 +406,13 @@
     "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
   },
   {
+    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
+  },
+  {
     "title": "VHS Harry Potter | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -453,12 +460,5 @@
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1986014568-vhs-evasion-o-victoria"
-  },
-  {
-    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
   }
 ]
