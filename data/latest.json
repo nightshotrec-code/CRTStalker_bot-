@@ -112,18 +112,18 @@
     "link": "https://es.wallapop.com/item/cable-rgb-para-consolas-retro-pvm-y-bvm-1074157590"
   },
   {
-    "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
-    "platform": "Wallapop",
-    "price": "420 €",
-    "location": "Málaga",
-    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
-  },
-  {
     "title": "Sony PVM 6041 QM de Segunda mano por 270 EUR en Salamanca | Wallapop",
     "platform": "Wallapop",
     "price": "270 €",
     "location": "Salamanca",
     "link": "https://es.wallapop.com/item/sony-pvm-6041-qm-1035080548"
+  },
+  {
+    "title": "Monitor Sony Trinitron PVM-20M2MDE de Segunda mano por 420 EUR en Málaga | Wallapop",
+    "platform": "Wallapop",
+    "price": "420 €",
+    "location": "Málaga",
+    "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
   },
   {
     "title": "Monitor Sony Trimaster EL 16’5” OLED de Segunda mano por 5.500 EUR en Santiago de Compostela | Wallapop",
@@ -357,13 +357,6 @@
     "link": "https://es.wallapop.com/item/camara-sony-handycam-video8-ccd-f340e-974035794"
   },
   {
-    "title": "Digitalización Cintas Mini Dv DVcam Hi8 video 8 de Segunda mano por 10 EUR en Barcelona | Wallapop",
-    "platform": "Wallapop",
-    "price": "10 €",
-    "location": "Barcelona",
-    "link": "https://es.wallapop.com/item/digitalizacion-betacam-sp-sx-y-digital-dvcam-hi8-562161805"
-  },
-  {
     "title": "Sony Handycam Hi8 CCD-TR780E de Segunda mano por 100 EUR en Almería | Wallapop",
     "platform": "Wallapop",
     "price": "100 €",
@@ -371,11 +364,18 @@
     "link": "https://es.wallapop.com/item/sony-handycam-hi8-ccd-tr780e-1135368362"
   },
   {
-    "title": "CAMARA HI8 TRV67 SONY VIDEO HI8 de Segunda mano por 75 EUR en Sevilla | Wallapop",
+    "title": "Digitalización Cintas Mini Dv DVcam Hi8 video 8 de Segunda mano por 10 EUR en Barcelona | Wallapop",
     "platform": "Wallapop",
-    "price": "75 €",
-    "location": "Sevilla",
-    "link": "https://es.wallapop.com/item/camara-sony-video-hi8-1112681284"
+    "price": "10 €",
+    "location": "Barcelona",
+    "link": "https://es.wallapop.com/item/digitalizacion-betacam-sp-sx-y-digital-dvcam-hi8-562161805"
+  },
+  {
+    "title": "Cámara de vídeo sony ccd-f330e handycam de Segunda mano por 30 EUR en Valencia | Wallapop",
+    "platform": "Wallapop",
+    "price": "30 €",
+    "location": "Valencia",
+    "link": "https://es.wallapop.com/item/camara-de-video-sony-ccd-f330e-handycam-1021894633"
   },
   {
     "title": "Camera Kohka super 8 | Vinted",
