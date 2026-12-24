@@ -98,6 +98,13 @@
     "link": "https://es.wallapop.com/item/2-monitores-sony-pvm-20l4-crt-1163214143"
   },
   {
+    "title": "Sony PVM 6041 QM de Segunda mano por 270 EUR en Salamanca | Wallapop",
+    "platform": "Wallapop",
+    "price": "270 €",
+    "location": "Salamanca",
+    "link": "https://es.wallapop.com/item/sony-pvm-6041-qm-1035080548"
+  },
+  {
     "title": "Monitor Sony Trimaster EL 16’5” OLED de Segunda mano por 5.500 EUR en Santiago de Compostela | Wallapop",
     "platform": "Wallapop",
     "price": "5500 €",
@@ -110,13 +117,6 @@
     "price": "250 €",
     "location": "Arenas de San Pedro",
     "link": "https://es.wallapop.com/item/monitor-commodore-1084s-1157839706"
-  },
-  {
-    "title": "Sony PVM 6041 QM de Segunda mano por 270 EUR en Salamanca | Wallapop",
-    "platform": "Wallapop",
-    "price": "270 €",
-    "location": "Salamanca",
-    "link": "https://es.wallapop.com/item/sony-pvm-6041-qm-1035080548"
   },
   {
     "title": "Cable scart bnc rgb con extractor sincros de Segunda mano por 24 EUR en Madrid | Wallapop",
@@ -385,18 +385,18 @@
     "link": "https://www.vinted.es/items/8456381380-camera-kohka-super-8"
   },
   {
-    "title": "Vhs phantasma | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/4572781124-vhs-phantasma"
-  },
-  {
     "title": "Video VHS - Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/2719124674-video-vhs"
+  },
+  {
+    "title": "Vhs phantasma | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/4572781124-vhs-phantasma"
   },
   {
     "title": "Lot de 5 cassette Philips VHS E195 | Vinted",
@@ -434,13 +434,6 @@
     "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
   },
   {
-    "title": "VHS Harry Potter | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1177567159-vhs-harry-potter"
-  },
-  {
     "title": "Vhs Dragon Ball Gt | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -448,11 +441,11 @@
     "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
   },
   {
-    "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
+    "title": "VHS Harry Potter | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
+    "link": "https://www.vinted.es/items/1177567159-vhs-harry-potter"
   },
   {
     "title": "La Vanguardia VHS Barcelona des de l'Aire | Vinted",
@@ -469,10 +462,24 @@
     "link": "https://www.vinted.es/items/1624661720-cinta-de-video-vhs-les-tres-bessones-la-volta-al-mon-en-80-dies"
   },
   {
+    "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
+  },
+  {
     "title": "El silencio de los corderos (1991) - VHS, Thriller, Crimen, Suspenso | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/5881404937-el-silencio-de-los-corderos-1991-vhs-thriller-crimen-suspenso"
+  },
+  {
+    "title": "VHS Evasión o Victoria | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1986014568-vhs-evasion-o-victoria"
   }
 ]
