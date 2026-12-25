@@ -112,13 +112,6 @@
     "link": "https://es.wallapop.com/item/monitor-sony-trinitron-pvm-20m2mde-1281942070"
   },
   {
-    "title": "Monitor Sony Trimaster EL 16’5” OLED de Segunda mano por 5.500 EUR en Santiago de Compostela | Wallapop",
-    "platform": "Wallapop",
-    "price": "5500 €",
-    "location": "Santiago de Compostela",
-    "link": "https://es.wallapop.com/item/monitor-grado-1-sony-trimaster-el-165-1050933856"
-  },
-  {
     "title": "Cable scart bnc rgb con extractor sincros de Segunda mano por 24 EUR en Madrid | Wallapop",
     "platform": "Wallapop",
     "price": "24 €",
@@ -131,6 +124,13 @@
     "price": "270 €",
     "location": "Salamanca",
     "link": "https://es.wallapop.com/item/sony-pvm-6041-qm-1035080548"
+  },
+  {
+    "title": "Monitor Sony Trimaster EL 16’5” OLED de Segunda mano por 5.500 EUR en Santiago de Compostela | Wallapop",
+    "platform": "Wallapop",
+    "price": "5500 €",
+    "location": "Santiago de Compostela",
+    "link": "https://es.wallapop.com/item/monitor-grado-1-sony-trimaster-el-165-1050933856"
   },
   {
     "title": "Sony P232 el sucesor del monitor PVM 29\", para PC de Segunda mano por 1.290 EUR en Barcelona | Wallapop",
@@ -441,18 +441,18 @@
     "link": "https://www.vinted.es/items/4220134036-la-vanguardia-vhs-barcelona-des-de-laire"
   },
   {
-    "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
-  },
-  {
     "title": "Vhs Dragon Ball Gt | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
+  },
+  {
+    "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
   },
   {
     "title": "Cinta de vídeo VHS Les tres bessones. La volta al món en 80 dies. | Vinted",
