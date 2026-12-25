@@ -161,18 +161,18 @@
     "link": "https://es.wallapop.com/item/tv-sony-trinitron-kv-25c1b-1148844638"
   },
   {
-    "title": "Televisor Sony Trinitron 14 pulgadas años 80 de Segunda mano por 50 EUR en Badalona | Wallapop",
-    "platform": "Wallapop",
-    "price": "50 €",
-    "location": "Badalona",
-    "link": "https://es.wallapop.com/item/televisor-sony-trinitron-14-pulgadas-anos-80-1318511164"
-  },
-  {
     "title": "TV Sony 32\" Trinitron CRT + mueble de Segunda mano por 120 EUR en Estepona | Wallapop",
     "platform": "Wallapop",
     "price": "120 €",
     "location": "Estepona",
     "link": "https://es.wallapop.com/item/tv-sony-trinitron-crt---mueble-903360830"
+  },
+  {
+    "title": "Televisor Sony Trinitron 14 pulgadas años 80 de Segunda mano por 50 EUR en Badalona | Wallapop",
+    "platform": "Wallapop",
+    "price": "50 €",
+    "location": "Badalona",
+    "link": "https://es.wallapop.com/item/televisor-sony-trinitron-14-pulgadas-anos-80-1318511164"
   },
   {
     "title": "Televisor Sony Trinitron KV-14M1E de Segunda mano por 90 EUR en Ali | Wallapop",
@@ -245,18 +245,18 @@
     "link": "https://es.wallapop.com/item/tv-monitor-sony-trinitron-crt-14-kv-14lt1e-1226733845"
   },
   {
-    "title": "Televisión Sony Trinitron de Segunda mano por 120 EUR en Villablino | Wallapop",
-    "platform": "Wallapop",
-    "price": "120 €",
-    "location": "Villablino",
-    "link": "https://es.wallapop.com/item/television-sony-trinitron-971114589"
-  },
-  {
     "title": "Sony black Trinitron KV-X2573E TV de Segunda mano por 40 EUR en Valladolid | Wallapop",
     "platform": "Wallapop",
     "price": "40 €",
     "location": "Valladolid",
     "link": "https://es.wallapop.com/item/sony-trinitron-kv-x2573e-tv-1189320622"
+  },
+  {
+    "title": "TV Sony Trinitron 14 MSX de Segunda mano por 250 EUR en Esplugues de Llobregat | Wallapop",
+    "platform": "Wallapop",
+    "price": "250 €",
+    "location": "Esplugues de Llobregat",
+    "link": "https://es.wallapop.com/item/tv-sony-trinitron-14-msx-1188697585"
   },
   {
     "title": "Videocámara Sony Digital8 TRV238E de Segunda mano por 230 EUR en Puerto Real | Wallapop",
@@ -420,6 +420,13 @@
     "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
   },
   {
+    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
+  },
+  {
     "title": "VHS Harry Potter | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -434,18 +441,18 @@
     "link": "https://www.vinted.es/items/4220134036-la-vanguardia-vhs-barcelona-des-de-laire"
   },
   {
-    "title": "Vhs Dragon Ball Gt | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
-  },
-  {
     "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
+  },
+  {
+    "title": "Vhs Dragon Ball Gt | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
   },
   {
     "title": "Cinta de vídeo VHS Les tres bessones. La volta al món en 80 dies. | Vinted",
@@ -467,12 +474,5 @@
     "price": null,
     "location": "España · ubicación no visible",
     "link": "https://www.vinted.es/items/1986014568-vhs-evasion-o-victoria"
-  },
-  {
-    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
   }
 ]
