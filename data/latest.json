@@ -322,13 +322,6 @@
     "link": "https://es.wallapop.com/item/camara-video-sony-video-8-pro-1198319556"
   },
   {
-    "title": "Videocámara CCD V6000E -recamabios de segunda mano por 85 EUR en Barcelona en WALLAPOP",
-    "platform": "Wallapop",
-    "price": "85 €",
-    "location": "Barcelona",
-    "link": "https://es.wallapop.com/item/videocamara-ccd-v6000e-recamabios-945076208"
-  },
-  {
     "title": "CAMARA HI8 TRV67 SONY VIDEO HI8 de Segunda mano por 75 EUR en Sevilla | Wallapop",
     "platform": "Wallapop",
     "price": "75 €",
@@ -350,6 +343,13 @@
     "link": "https://es.wallapop.com/item/camara-de-video-sony-hi8-1108323476"
   },
   {
+    "title": "Videocámara CCD V6000E -recamabios de segunda mano por 85 EUR en Barcelona en WALLAPOP",
+    "platform": "Wallapop",
+    "price": "85 €",
+    "location": "Barcelona",
+    "link": "https://es.wallapop.com/item/videocamara-ccd-v6000e-recamabios-945076208"
+  },
+  {
     "title": "Camara sony handycam video8 CCD-F340E de segunda mano por 25 EUR en Girona en WALLAPOP",
     "platform": "Wallapop",
     "price": "25 €",
@@ -369,13 +369,6 @@
     "price": "197 €",
     "location": "Madrid",
     "link": "https://es.wallapop.com/item/camarasony-handycam-ntsc-video-8-ccd-f77-1104942800"
-  },
-  {
-    "title": "Sony Handycam Hi8 CCD-TR780E de Segunda mano por 100 EUR en Almería | Wallapop",
-    "platform": "Wallapop",
-    "price": "100 €",
-    "location": "Almería",
-    "link": "https://es.wallapop.com/item/sony-handycam-hi8-ccd-tr780e-1135368362"
   },
   {
     "title": "Camera Kohka super 8 | Vinted",
@@ -420,20 +413,6 @@
     "link": "https://www.vinted.es/items/1177567159-vhs-harry-potter"
   },
   {
-    "title": "Película La Bella Durmiente VHS | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
-  },
-  {
-    "title": "El silencio de los corderos (1991) - VHS, Thriller, Crimen, Suspenso | Vinted",
-    "platform": "Vinted",
-    "price": null,
-    "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/5881404937-el-silencio-de-los-corderos-1991-vhs-thriller-crimen-suspenso"
-  },
-  {
     "title": "La Vanguardia VHS Barcelona des de l'Aire | Vinted",
     "platform": "Vinted",
     "price": null,
@@ -441,11 +420,18 @@
     "link": "https://www.vinted.es/items/4220134036-la-vanguardia-vhs-barcelona-des-de-laire"
   },
   {
-    "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
+    "title": "La Cenicienta VHS | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
+    "link": "https://www.vinted.es/items/1666651385-la-cenicienta-vhs"
+  },
+  {
+    "title": "Película La Bella Durmiente VHS | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/3390689143-pelicula-la-bella-durmiente-vhs"
   },
   {
     "title": "Cinta de vídeo VHS Les tres bessones. La volta al món en 80 dies. | Vinted",
@@ -455,11 +441,11 @@
     "link": "https://www.vinted.es/items/1624661720-cinta-de-video-vhs-les-tres-bessones-la-volta-al-mon-en-80-dies"
   },
   {
-    "title": "Vhs Dragon Ball Gt | Vinted",
+    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
+    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
   },
   {
     "title": "VHS Evasión o Victoria | Vinted",
@@ -469,10 +455,17 @@
     "link": "https://www.vinted.es/items/1986014568-vhs-evasion-o-victoria"
   },
   {
-    "title": "Coleccion entera Ferrari Vhs video 8unidades | Vinted",
+    "title": "Vhs Dragon Ball Gt | Vinted",
     "platform": "Vinted",
     "price": null,
     "location": "España · ubicación no visible",
-    "link": "https://www.vinted.es/items/1778906937-coleccion-entera-ferrari-vhs-video-8unidades"
+    "link": "https://www.vinted.es/items/605401006-vhs-dragon-ball-gt"
+  },
+  {
+    "title": "VHS Stargate puerta a las estrellas pelicula de ciencia ficción | Vinted",
+    "platform": "Vinted",
+    "price": null,
+    "location": "España · ubicación no visible",
+    "link": "https://www.vinted.es/items/4101911260-vhs-stargate-puerta-a-las-estrellas-pelicula-de-ciencia-ficcion"
   }
 ]
